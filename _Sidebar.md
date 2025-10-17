@@ -2,9 +2,9 @@
 
 ### Getting Started
 - [[Home]]
-- [[How-to-Play]]
-- [[Game-Features]]
+- [[How to Play]]
+- [[Game Features]]
 
 ### Technical
-- [[AI-Difficulty-Levels]]
-- [[Development-Guide]]
+- [[AI Difficulty Levels]] 
+- [[Development Guide]]
