@@ -10,11 +10,17 @@
 
 ```bash
 Tic-Tac-Toe-Titan/
-├── [index.html](https://index.html/) # Main game interface and structure
-├── styles.css # Complete styling with CSS variables
-├── script.js # Game logic, AI, and event handlers
-├── [README.md](https://readme.md/) # Project documentation
-└── LICENSE # MIT License
+├── .github/
+│   └── ISSUE_TEMPLATE/
+│       ├── bug_report.md
+│       └── feature_request.md
+├── index.html          # Main game interface
+├── styles.css          # Complete visual styling
+├── script.js           # Game logic and AI implementation  
+├── CONTRIBUTING.md     # Contribution guidelines
+├── SECURITY.md         # Security policy
+├── README.md           # Project documentation
+└── LICENSE             # MIT License
 ```
 
 ## Key Files Explained
@@ -71,3 +77,8 @@ function minimax(board, depth, isMaximizing) {
 - Firefox 55+
 - Safari 12+
 - Edge 79+
+
+## Project Management
+- [Contributing Guidelines](../CONTRIBUTING.md) - How to contribute to this project
+- [Security Policy](../SECURITY.md) - Security reporting process
+- [Issue Templates](../../issues/new/choose) - Bug reports and feature requests
